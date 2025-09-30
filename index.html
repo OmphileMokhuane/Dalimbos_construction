@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Da Limbos Construction provides professional engineering and industrial solutions in South Africa. Specializing in pump repairs, motor services, and mechanical maintenance for mining and industrial sectors.">
+    <meta name="keywords" content="construction services South Africa, industrial repairs, pump repair, motor services, mining equipment, engineering solutions, North West Province, mechanical repairs">
+    <meta name="author" content="Da Limbos Construction">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:title" content="Da Limbos Construction - Professional Engineering Services">
+    <meta property="og:description" content="Quality engineering services and industrial solutions. Specializing in pumps, motors, and mechanical repairs across South Africa.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.dalimbosconstruction.co.za">
+    <meta property="og:image" content="images/logo.png">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="apple-touch-icon" href="images/logo.png">
+    
+    <title>Da Limbos Construction | Professional Engineering & Industrial Solutions</title>
+    
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- Sticky Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="logo">
+            <img src="images/logo.png" alt="Da Limbos Construction Logo">
+            <p>Da Limbos Construction</p>
+        </div>
+        <button class="mobile-menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+            <span class="menu-icon"></span>
+            <span class="menu-icon"></span>
+            <span class="menu-icon"></span>
+        </button>
+        <div class="main-nav">
+            <ul class="nav-links">
+                <li><a href="#about" class="nav-link">About Us</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#vision" class="nav-link">Vision & Mission</a></li>
+                <li><a href="#contact" class="nav-link cta-nav">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header>
+        <img src="images/hero.png" alt="Construction site and industrial equipment" class="hero-bg" loading="eager">
+        
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Building Your Dreams</h1>
+                <p>Professional engineering services with quality craftsmanship and reliable results</p>
+                <a href="#contact" class="cta-button">Get Started</a>  
+            </div>
+            <div class="hero-img">
+                <img src="images/hero-pump.png" alt="Industrial mining pump equipment" class="hero-pump" loading="eager">
+            </div> 
+        </div>
+    </header>
+    
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <h2>About Us</h2>
+            <p>
+                Da Limbos Construction is committed to providing high-quality engineering services 
+                and industrial solutions. We specialize in mechanical and industrial repairs, ensuring 
+                precision, reliability, and cost-effective results. Our dedicated team works with proven 
+                procedures, advanced equipment, and a culture of continuous improvement to meet 
+                and exceed client expectations.
+            </p>
+            <p>
+                Guided by values of integrity, ownership, teamwork, and safety, we aim to become one 
+                of South Africa's leading providers of engineering and construction solutions while 
+                contributing to sustainable growth and empowerment in the industry.
+            </p>
+        </div>
+    </section>
+    
+    <!-- Services Section -->
+    <section id="services">
+        <div class="container">
+            <h2>Our Services</h2>
+            <p>We offer specialized repair, testing, and diagnostic services across a wide range of industrial equipment. Click on any service to learn more.</p>
+            
+            <div class="services-grid">
+                <!-- Pumps Service Card -->
+                <article class="service-card" data-service="pumps">
+                    <div class="service-header">
+                        <img src="images/vse-pump.png" alt="Industrial pump icon" class="service-icon" loading="lazy">
+                        <h3 class="service-title">Pumps</h3>
+                    </div>
+                    <p class="service-description">Testing, repair, diagnostics, impeller balancing, seal and bearing replacements, performance testing.</p>
+                    <button class="expand-btn" aria-label="Expand pump services details">
+                        <span class="expand-text">Learn More</span>
+                        <span class="expand-icon">+</span>
+                    </button>
+                    
+                    <div class="service-details">
+                        <h4>Specialized Pump Services</h4>
+                        <p>We specialize exclusively in the testing, repair, and diagnostics of industrial pumps, both onsite and in our fully equipped workshop. Our team has extensive experience working with a wide range of pump types and brands.</p>
+                        
+                        <h5>Pump Types We Service:</h5>
+                        <ul>
+                            <li>RNE Pumps</li>
+                            <li>Warman Centrifugal Pumps</li>
+                            <li>Submersible Pumps</li>
+                            <li>Slurry Pumps</li>
+                            <li>Multistage Pumps</li>
+                            <li>Vertical & Horizontal Pumps</li>
+                        </ul>
+                        
+                        <h5>Our Services Include:</h5>
+                        <ul>
+                            <li>Complete strip-down inspections and diagnostics</li>
+                            <li>Precision mechanical repairs and replacements</li>
+                            <li>Pump performance testing</li>
+                            <li>Shaft and impeller balancing</li>
+                            <li>Seal and bearing replacements</li>
+                            <li>Reassembly and pressure/leak testing</li>
+                            <li>Failure analysis and reporting</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Motors Service Card -->
+                <article class="service-card" data-service="motors">
+                    <div class="service-header">
+                        <img src="images/motor.png" alt="Electric motor icon" class="service-icon" loading="lazy">
+                        <h3 class="service-title">Motors</h3>
+                    </div>
+                    <p class="service-description">Repairs for low & high voltage motors, AC/DC motors, winding replacements, load testing, and failure analysis.</p>
+                    <button class="expand-btn" aria-label="Expand motor services details">
+                        <span class="expand-text">Learn More</span>
+                        <span class="expand-icon">+</span>
+                    </button>
+                    
+                    <div class="service-details">
+                        <h4>Industrial Motor Solutions</h4>
+                        <p>We specialize in the repair, testing, and diagnostics of industrial motors, both onsite and in our workshop. Our team is experienced with a wide range of motor types and brands.</p>
+                        
+                        <h5>Motor Types We Service:</h5>
+                        <ul>
+                            <li>Low and High Voltage Motors</li>
+                            <li>AC & DC Motors</li>
+                            <li>Slip Ring Motors</li>
+                            <li>Squirrel Cage Motors</li>
+                            <li>Specialized Industrial Drive Motors</li>
+                        </ul>
+                        
+                        <h5>Our Services Include:</h5>
+                        <ul>
+                            <li>Full motor strip-down inspections and fault diagnostics</li>
+                            <li>Mechanical and electrical repairs</li>
+                            <li>Bearing and winding replacements</li>
+                            <li>Rotor and stator balancing</li>
+                            <li>Insulation resistance and high-voltage testing</li>
+                            <li>Reassembly and load testing</li>
+                            <li>Detailed failure analysis and reporting</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Vibrator Motors Service Card -->
+                <article class="service-card" data-service="vibrator-motors">
+                    <div class="service-header">
+                        <img src="images/vibrator-motor.png" alt="Vibrator motor icon" class="service-icon" loading="lazy">
+                        <h3 class="service-title">Vibrator Motors</h3>
+                    </div>
+                    <p class="service-description">Maintenance of electric and unbalanced vibrator motors, rewinding, balancing, housing refurbishment.</p>
+                    <button class="expand-btn" aria-label="Expand vibrator motor services details">
+                        <span class="expand-text">Learn More</span>
+                        <span class="expand-icon">+</span>
+                    </button>
+                    
+                    <div class="service-details">
+                        <h4>Vibrator Motor Specialists</h4>
+                        <p>We provide dedicated services for industrial vibrator motors, ensuring reliable performance in demanding applications.</p>
+                        
+                        <h5>Vibrator Motor Types:</h5>
+                        <ul>
+                            <li>Electric Vibrator Motors</li>
+                            <li>Unbalanced Vibrator Motors</li>
+                            <li>Custom and OEM-Specific Vibrator Units</li>
+                        </ul>
+                        
+                        <h5>Our Services Include:</h5>
+                        <ul>
+                            <li>Strip-down inspections and diagnostics</li>
+                            <li>Replacement of bearings, seals, and shafts</li>
+                            <li>Balancing of rotating assemblies</li>
+                            <li>Electrical testing and rewinding</li>
+                            <li>Housing refurbishment and reassembly</li>
+                            <li>Performance testing under simulated load</li>
+                            <li>Failure analysis with technical reporting</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Conveyor Pulleys Service Card -->
+                <article class="service-card" data-service="conveyor-pulleys">
+                    <div class="service-header">
+                        <img src="images/pulley.png" alt="Conveyor pulley icon" class="service-icon" loading="lazy">
+                        <h3 class="service-title">Conveyor Pulleys</h3>
+                    </div>
+                    <p class="service-description">Refurbishment and repair of drive, tail, bend, snub, and wing pulleys, including lagging replacement and alignment checks.</p>
+                    <button class="expand-btn" aria-label="Expand conveyor pulley services details">
+                        <span class="expand-text">Learn More</span>
+                        <span class="expand-icon">+</span>
+                    </button>
+                    
+                    <div class="service-details">
+                        <h4>Conveyor Pulley Solutions</h4>
+                        <p>We deliver comprehensive solutions for the repair, maintenance, and refurbishment of conveyor pulleys across mining and industrial operations.</p>
+                        
+                        <h5>Pulley Types We Service:</h5>
+                        <ul>
+                            <li>Drive Pulleys</li>
+                            <li>Tail Pulleys</li>
+                            <li>Bend & Snub Pulleys</li>
+                            <li>Wing Pulleys</li>
+                        </ul>
+                        
+                        <h5>Our Services Include:</h5>
+                        <ul>
+                            <li>Complete pulley inspection and diagnostics</li>
+                            <li>Lagging replacement and refurbishment</li>
+                            <li>Shaft, hub, and bearing repairs</li>
+                            <li>Balancing and alignment checks</li>
+                            <li>Welding, machining, and surface reconditioning</li>
+                            <li>Reassembly and operational testing</li>
+                            <li>Failure analysis and reporting</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Trackless Machinery Service Card -->
+                <article class="service-card" data-service="trackless-machinery">
+                    <div class="service-header">
+                        <img src="images/tmm.png" alt="Mining machinery icon" class="service-icon" loading="lazy">
+                        <h3 class="service-title">Trackless Machinery</h3>
+                    </div>
+                    <p class="service-description">Repairs for LHD machines, drill rig machinery, and other mining equipment.</p>
+                    <button class="expand-btn" aria-label="Expand trackless machinery services details">
+                        <span class="expand-text">Learn More</span>
+                        <span class="expand-icon">+</span>
+                    </button>
+                    
+                    <div class="service-details">
+                        <h4>Mining Equipment Expertise</h4>
+                        <p>Specialized repairs and maintenance for trackless mining machinery to keep your operations running smoothly.</p>
+                        
+                        <h5>Equipment We Service:</h5>
+                        <ul>
+                            <li>LHD (Load-Haul-Dump) Machines</li>
+                            <li>Drill Rig Machinery</li>
+                            <li>Underground Mining Vehicles</li>
+                            <li>Auxiliary Mining Equipment</li>
+                        </ul>
+                        
+                        <h5>Our Services Include:</h5>
+                        <ul>
+                            <li>Complete mechanical diagnostics</li>
+                            <li>Hydraulic system repairs</li>
+                            <li>Component replacement and refurbishment</li>
+                            <li>Preventative maintenance programs</li>
+                            <li>Onsite and workshop repairs</li>
+                            <li>Technical support and consultation</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Additional Engineering Solutions Card -->
+                <article class="service-card" data-service="other">
+                    <div class="service-header">
+                        <img src="images/welding.png" alt="Welding and engineering icon" class="service-icon" loading="lazy">
+                        <h3 class="service-title">Additional Engineering Solutions</h3>
+                    </div>
+                    <p class="service-description">Precision strip-down inspections, welding, machining, diagnostics, and custom mechanical solutions.</p>
+                    <button class="expand-btn" aria-label="Expand additional services details">
+                        <span class="expand-text">Learn More</span>
+                        <span class="expand-icon">+</span>
+                    </button>
+                    
+                    <div class="service-details">
+                        <h4>Custom Engineering Services</h4>
+                        <p>Beyond our core specializations, we offer a full range of engineering and mechanical services tailored to your specific needs.</p>
+                        
+                        <h5>Our Services Include:</h5>
+                        <ul>
+                            <li>Precision strip-down inspections</li>
+                            <li>Professional welding and fabrication</li>
+                            <li>CNC and conventional machining</li>
+                            <li>Advanced diagnostics and testing</li>
+                            <li>Custom mechanical design and solutions</li>
+                            <li>Equipment installation and commissioning</li>
+                            <li>Preventative maintenance planning</li>
+                            <li>Technical consultation services</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision & Mission Section -->
+    <section id="vision">
+        <div class="container">
+            <h2>Our Vision & Mission</h2>
+            <p>
+                <strong>Vision:</strong> To be one of South Africa's largest companies providing excellent 
+                engineering and construction services, delivering sustainable growth and continuously 
+                improving customer satisfaction. We plan to establish branches across South Africa with 
+                a standard culture of precision and delivery.
+            </p>
+            <p>
+                <strong>Mission:</strong> To exceed our customers' expectations in quality, delivery, and cost 
+                through continuous improvement and customer interaction. We provide quality 
+                engineering services and comprehensive industrial solutions tailored to client needs, 
+                constantly increasing efficiency and effectiveness for our clients.
+            </p>
+        </div>
+    </section>
+    
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <p>Get in touch with us for professional construction and engineering services tailored to your needs.</p>
+            
+            <div class="contact-info">
+                <div class="contact-item">
+                    <h3>📞 Phone</h3>
+                    <p><a href="tel:+27685088408">068 508 8408</a></p>
+                    <p><a href="tel:+27717676920">071 767 6920</a></p>
+                </div>
+                
+                <div class="contact-item">
+                    <h3>📧 Email</h3>
+                    <p><a href="mailto:madilelesego3@gmail.com">madilelesego3@gmail.com</a></p>
+                    <p><a href="mailto:madileboikhutso@gmail.com">madileboikhutso@gmail.com</a></p>
+                </div>
+                
+                <div class="contact-item">
+                    <h3>📍 Location</h3>
+                    <p>North West Province, South Africa</p>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <form class="contact-form" id="contactForm" action="https://formspree.io/f/mgvnklow" method="POST">
+                <h3>Send Us a Message</h3>
+                
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="name" class="form-control" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" class="form-control" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" class="form-control">
+                </div>
+                
+                <div class="form-group">
+                    <label for="service">Service Interest</label>
+                    <select id="service" name="service" class="form-control">
+                        <option value="">Select a service</option>
+                        <option value="pumps">Pumps</option>
+                        <option value="motors">Motors</option>
+                        <option value="vibrator-motors">Vibrator Motors</option>
+                        <option value="conveyor-pulleys">Conveyor Pulleys</option>
+                        <option value="trackless-machinery">Trackless Machinery</option>
+                        <option value="other">Other Engineering Solutions</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Message *</label>
+                    <textarea id="message" name="message" class="form-control" rows="5" required></textarea>
+                </div>
+                
+                <button type="submit" class="cta-button">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2025 Da Limbos Construction. All rights reserved.</p>
+            <p>Professional Engineering & Industrial Solutions</p>
+        </div>
+    </footer>
+</body>
+</html>
